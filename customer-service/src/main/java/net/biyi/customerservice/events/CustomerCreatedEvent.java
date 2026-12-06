@@ -1,4 +1,4 @@
-package net.biyi.customerservice.commands.events;
+package net.biyi.customerservice.events;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

@@ -3,7 +3,7 @@ package net.biyi.customerservice.commands.aggregates;
 
 import lombok.extern.slf4j.Slf4j;
 import net.biyi.customerservice.commands.commands.AddCustomerCommand;
-import net.biyi.customerservice.commands.events.CustomerCreatedEvent;
+import net.biyi.customerservice.events.CustomerCreatedEvent;
 
 import org.axonframework.extension.spring.stereotype.EventSourced;
 import org.axonframework.eventsourcing.annotation.EventSourcingHandler;
